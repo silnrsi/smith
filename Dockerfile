@@ -260,8 +260,6 @@ RUN --mount=type=cache,target=/var/cache/apt,sharing=private \
       dialog \
       libaa-bin
     paperconfig --paper a4
-    apt-get remove -y \
-	  texlive-latex-recommended tipa texlive-latex-base fonts-lmodern  
 EOT
 ARG robotomono_src=https://raw.githubusercontent.com/googlefonts/RobotoMono/main/fonts/ttf
 ADD --link \
